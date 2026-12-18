@@ -17,17 +17,3 @@ A responsive, two-page demo directory for NXTMRKT, a concept for discovering you
 
 ## Run locally
 Open `index.html` in a browser, or run a local server from this folder:
-
-```bash
-python -m http.server 8000
-```
-
-Then visit http://localhost:8000.
-
-## Publish free with Netlify
-1. Extract the ZIP file.
-2. Go to https://app.netlify.com/drop
-3. Drag the extracted `nxtmrkt-website` folder onto the page.
-4. Netlify will publish it and provide a public URL.
-
-The form is a front-end demonstration only. It validates input in the browser and does not send or store submissions. The listed brands and descriptions are illustrative examples; confirm details and obtain permission before using this as a live commercial directory.
