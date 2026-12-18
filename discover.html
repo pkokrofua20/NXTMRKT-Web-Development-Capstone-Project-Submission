@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore independent Ghanaian brands on NXTMRKT.">
+  <title>Discover | NXTMRKT</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="NXTMRKT home">NXT<span>MRKT</span><i>.</i></a>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="discover.html">Discover</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a class="nav-cta" href="#submit-brand">Submit a brand ↗</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="discover-hero container">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> THE DIRECTORY</p>
+      <h1>Good brands.<br><span>Great stories.</span></h1>
+      <p>Explore independent labels and creative businesses from Ghana's next generation.</p>
+    </section>
+
+    <section class="directory container" aria-labelledby="directory-title">
+      <div class="directory-heading">
+        <div><p class="eyebrow">THE LINE-UP</p><h2 id="directory-title">Find your next favourite.</h2></div>
+        <label class="search-label" for="brand-search">Search brands
+          <input type="search" id="brand-search" placeholder="Try a name or category...">
+        </label>
+      </div>
+      <div class="filters" role="group" aria-label="Filter brands by category">
+        <button class="filter-button selected" data-filter="all" aria-pressed="true">All brands</button>
+        <button class="filter-button" data-filter="fashion" aria-pressed="false">Fashion</button>
+        <button class="filter-button" data-filter="lifestyle" aria-pressed="false">Lifestyle</button>
+        <button class="filter-button" data-filter="creative" aria-pressed="false">Creative</button>
+      </div>
+      <p class="results-count" id="results-count" aria-live="polite">Showing 3 brands</p>
+      <div class="brand-grid" id="brand-grid">
+        <article class="brand-card" data-category="fashion" data-search="for the plot ftp clothing culture fashion">
+          <div class="brand-art brand-art-purple" role="img" aria-label="Purple graphic featuring the initials FTP"><span>FTP<sup>®</sup></span><small>FOR THE PLOT</small></div>
+          <div class="brand-meta"><div><h3>For The Plot</h3><p>Fashion · Ghana</p></div><span class="brand-index">01</span></div>
+          <p class="brand-description">Clothing and culture for people who make life a story.</p>
+          <span class="tag">Fashion</span>
+        </article>
+        <article class="brand-card" data-category="fashion" data-search="ambs wrld apparel independent fashion">
+          <div class="brand-art brand-art-orange" role="img" aria-label="Orange graphic with AMB'S WRLD lettering"><span>AMB'S<br>WRLD</span><small>INDEPENDENT EXPRESSION</small></div>
+          <div class="brand-meta"><div><h3>Ambs Wrld</h3><p>Apparel · Ghana</p></div><span class="brand-index">02</span></div>
+          <p class="brand-description">An independent fashion concept with its own point of view.</p>
+          <span class="tag">Fashion</span>
+        </article>
+        <article class="brand-card" data-category="lifestyle" data-search="purified everyday essentials lifestyle">
+          <div class="brand-art brand-art-green" role="img" aria-label="Green typographic graphic spelling Purified"><span>PURE<br>IFIED°</span><small>EVERYDAY, REIMAGINED</small></div>
+          <div class="brand-meta"><div><h3>Purified</h3><p>Lifestyle · Ghana</p></div><span class="brand-index">03</span></div>
+          <p class="brand-description">A lifestyle concept focused on everyday essentials.</p>
+          <span class="tag">Lifestyle</span>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No brands match that search. Try another name or category.</p>
+      <p class="small-note">This is a student project concept directory. Brand descriptions are illustrative and are not verified endorsements.</p>
+    </section>
+
+    <section class="submit-section" id="submit-brand">
+      <div class="container submit-layout">
+        <div><p class="eyebrow">BUILT BY THE NEXT GENERATION</p><h2>Got a brand?<br><span>Get discovered.</span></h2><p>Tell us a little about what you're building. This demo form validates your details locally and does not send or store submissions.</p></div>
+        <form class="brand-form" id="brand-form" novalidate>
+          <div class="form-row">
+            <div class="form-field"><label for="your-name">Your name</label><input id="your-name" name="name" type="text" placeholder="e.g. Ama Mensah" required></div>
+            <div class="form-field"><label for="brand-name">Brand name</label><input id="brand-name" name="brand" type="text" placeholder="Your brand" required></div>
+          </div>
+          <div class="form-field"><label for="brand-email">Email address</label><input id="brand-email" name="email" type="email" placeholder="you@example.com" required></div>
+          <div class="form-field"><label for="brand-category">What do you create?</label><select id="brand-category" name="category" required><option value="">Choose a category</option><option>Fashion</option><option>Lifestyle</option><option>Creative</option><option>Other</option></select></div>
+          <button class="button button-dark form-submit" type="submit">Submit brand details ↗</button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top"><a class="logo logo-light" href="index.html">NXT<span>MRKT</span><i>.</i></a><p>Discover local. Think next.</p><a href="mailto:hello@nxtmrkt.example">Say hello ↗</a></div>
+    <div class="container footer-bottom"><span>© 2026 NXTMRKT</span><span>MADE FOR THE NEXT GENERATION.</span><a href="index.html">Back home ↑</a></div>
+  </footer>
+</body>
+</html>
